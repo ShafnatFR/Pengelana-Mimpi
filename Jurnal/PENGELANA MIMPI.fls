@@ -1,10 +1,10 @@
-PWD /home/game/Code
+PWD /home/game/Code/Jurnal
 INPUT /etc/texmf/web2c/texmf.cnf
 INPUT /usr/share/texmf/web2c/texmf.cnf
 INPUT /usr/share/texlive/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /home/game/Code/tes.tex
-OUTPUT tes.log
+INPUT /home/game/Code/Jurnal/PENGELANA MIMPI.tex
+OUTPUT PENGELANA MIMPI.log
 INPUT /usr/share/texlive/texmf-dist/tex/latex/memoir/memoir.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/memoir/memoir.cls
 INPUT /usr/share/texlive/texmf-dist/tex/latex/xpatch/xpatch.sty
@@ -110,10 +110,10 @@ INPUT /usr/share/texlive/texmf-dist/tex/latex/base/t1cmss.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/t1cmss.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/t1cmss.fd
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecss2488.tfm
-INPUT ./tes.aux
-INPUT ./tes.aux
-INPUT tes.aux
-OUTPUT tes.aux
+INPUT ./PENGELANA MIMPI.aux
+INPUT ./PENGELANA MIMPI.aux
+INPUT PENGELANA MIMPI.aux
+OUTPUT PENGELANA MIMPI.aux
 INPUT /usr/share/texlive/texmf-dist/tex/latex/microtype/mt-EBGaramond.cfg
 INPUT /usr/share/texlive/texmf-dist/tex/latex/microtype/mt-EBGaramond.cfg
 INPUT /usr/share/texlive/texmf-dist/tex/latex/microtype/mt-EBGaramond.cfg
@@ -132,7 +132,7 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm
-OUTPUT tes.pdf
+OUTPUT PENGELANA MIMPI.pdf
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/ebgaramond/EBGaramond-Bold-osf-t1.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/ebgaramond/EBGaramond-Bold-osf-t1--base.tfm
 INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
@@ -145,9 +145,9 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmmi10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/ebgaramond/EBGaramond-Regular-osf-t1.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecss2074.tfm
-INPUT ./tes.toc
-INPUT ./tes.toc
-INPUT tes.toc
+INPUT ./PENGELANA MIMPI.toc
+INPUT ./PENGELANA MIMPI.toc
+INPUT PENGELANA MIMPI.toc
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/ebgaramond/EBGaramond-Bold-osf-t1.tfm
 INPUT /usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-t1.enc
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/ebgaramond/EBGaramond-Bold-osf-t1.vf
@@ -158,8 +158,8 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/ebgaramond/EBGaramond-Itali
 INPUT /usr/share/texlive/texmf-dist/fonts/enc/dvips/ebgaramond/ebg_ljow5q.enc
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/ebgaramond/EBGaramond-Italic-osf-t1.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/ebgaramond/EBGaramond-Italic-osf-t1.vf
-OUTPUT tes.toc
-INPUT tes.aux
+OUTPUT PENGELANA MIMPI.toc
+INPUT PENGELANA MIMPI.aux
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Bold.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Italic.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/ebgaramond/EBGaramond-Regular.pfb

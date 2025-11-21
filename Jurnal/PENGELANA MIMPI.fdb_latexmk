@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1763734639.98939 "/home/game/Code/tes.tex" "tes.pdf" "tes" 1763734640.95672 0
+["pdflatex"] 1763739141.76545 "/home/game/Code/Jurnal/PENGELANA MIMPI.tex" "PENGELANA MIMPI.pdf" "PENGELANA MIMPI" 1763739143.00247 0
   "/etc/texmf/web2c/texmf.cnf" 1763684356.27012 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/game/Code/tes.tex" 1763734639.76521 1754 7fa7ae61f1f8e9c264def27587b88e21 ""
+  "/home/game/Code/Jurnal/PENGELANA MIMPI.tex" 1763739141.49388 1752 9d05a1d2066860acfecefcb6f6cd49ce ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/ebgaramond/ebg_ljow5q.enc" 1679344195 3064 ad039a5bf6faa075ad3278d742de72a1 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/ebgaramond/ebg_tcdnmr.enc" 1679344195 3038 e164542e716a689948526cfb8c023ec2 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -88,12 +88,12 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1763684372.54939 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1763684391 8214270 3b2ea4c2d3ccbb429d10f6f94fe557c0 ""
-  "tes.aux" 1763734640.85375 553 506a215e237840242a8ebfe1f2a4718e "pdflatex"
-  "tes.tex" 1763734639.76521 1754 7fa7ae61f1f8e9c264def27587b88e21 ""
-  "tes.toc" 1763734640.85475 181 800de76a3db60dbb8ca7880563f7e6b8 "pdflatex"
+  "PENGELANA MIMPI.aux" 1763739142.88587 553 506a215e237840242a8ebfe1f2a4718e "pdflatex"
+  "PENGELANA MIMPI.tex" 1763739141.49388 1752 9d05a1d2066860acfecefcb6f6cd49ce ""
+  "PENGELANA MIMPI.toc" 1763739142.88787 181 800de76a3db60dbb8ca7880563f7e6b8 "pdflatex"
   (generated)
-  "tes.aux"
-  "tes.log"
-  "tes.pdf"
-  "tes.toc"
+  "PENGELANA MIMPI.aux"
+  "PENGELANA MIMPI.log"
+  "PENGELANA MIMPI.pdf"
+  "PENGELANA MIMPI.toc"
   (rewritten before read)
