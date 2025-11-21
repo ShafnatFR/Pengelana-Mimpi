@@ -1,0 +1,4 @@
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{Daftar Isi}{ii}{}%
+\contentsline {chapter}{Prakata}{iii}{}%
+\contentsline {chapter}{\chapternumberline {1}Titik Awal}{1}{}%

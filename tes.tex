@@ -1,0 +1,58 @@
+\documentclass[a5paper, 11pt, openany]{memoir}
+
+% --- PENGATURAN BAHASA & FONT ---
+\usepackage[indonesian]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{ebgaramond} % Font klasik yang elegan dan mudah dibaca
+\usepackage{microtype}  % Meningkatkan kualitas spasi dan kerning
+
+% --- PENGATURAN HALAMAN ---
+\usepackage[top=2cm, bottom=2cm, left=2cm, right=2cm]{geometry}
+\parindent0pt \parskip10pt % Gaya paragraf modern (tanpa indent, ada jarak)
+
+% --- PENGATURAN BAB ---
+\chapterstyle{ell} % Gaya judul bab yang minimalis dan elegan
+
+% --- METADATA ---
+\title{\textbf{PENGELANA MIMPI} \\ \large Sebuah Jurnal Kehidupan}
+\author{Shafnat Fuaini Ramadhan}
+\date{21 Nopember 2025 - Akhir Usia.}
+
+\begin{document}
+
+% --- BAGIAN AWAL (Front Matter) ---
+\frontmatter
+\maketitle
+\newpage
+\tableofcontents
+
+% --- KATA PENGANTAR ---
+\chapter*{Prakata}
+Halaman ini adalah permulaan dari sebuah perjalanan panjang. 
+Di sini, saya berjanji untuk jujur pada diri sendiri, merekam 
+jejak langkah, kesedihan, dan kemenangan kecil yang membentuk siapa saya.
+\\
+
+
+
+\addcontentsline{toc}{chapter}{Prakata}
+
+% --- BAGIAN ISI (Main Matter) ---
+\mainmatter
+
+% Contoh Bab Pertama
+\chapter{Titik Awal}
+\textit{Tanggal: \today}
+
+Di sinilah semuanya bermula. Bukan karena saya melupakan masa lalu, 
+tetapi karena hari ini saya memutuskan untuk mulai mengingatnya dengan sadar...
+\newpage
+Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam, minus 
+perferendis, obcaecati hic unde vitae reprehenderit, aliquid ullam expedita 
+amet nesciunt accusamus temporibus consequuntur! Rerum cupiditate 
+placeat deleniti doloribus quam.
+% Nanti kita akan menambahkan file eksternal agar rapi, contoh:
+% \input{chapters/2024_november.tex}
+
+\end{document}
